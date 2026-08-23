@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Yousef G. Baarah — Strategic Communications, Brand & Reputation Executive",
+      "hasCanvas": false,
+      "bodyTextLen": 4650,
+      "bodyTextHash": "9059cc1ec6a333df6131df2d11adbf6348c2ae5bd97237b0d836508b09d29405",
+      "bodyTextPrefix": "Skip to content YGB• STRATEGIC RELEVANCE PROOF SELECTED WORK DOC",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Yousef G. Baarah — Strategic Communications, Brand & Reputation Executive",
+      "hasCanvas": false,
+      "bodyTextLen": 4597,
+      "bodyTextHash": "5a32852375b23db259c0cf7816b54521309265a4c6ee2e12bd0f7bb861a056cb",
+      "bodyTextPrefix": "Skip to content YGB• MENU EXECUTIVE PROFILE · REGIONAL PERSPECTI",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
